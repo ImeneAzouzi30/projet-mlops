@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+repo_clone/
+*.joblib
+*.csv
+data/
+mlruns/
+.env
+*.env
